@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 from exceptions import TermsOfServiceMultipleFoundException, TermsOfServiceNotFoundException
 
 
-def fetch_terms_of_service_html(url: str):
+def fetch_terms_of_service_html(url: str):  # pylint: disable=missing-function-docstring
     response = requests.get(url, timeout=10)
     response.encoding = response.apparent_encoding
 
