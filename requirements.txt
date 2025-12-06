@@ -1,0 +1,13 @@
+astroid==4.0.2
+autopep8==2.3.2
+beautifulsoup4==4.14.3
+dill==0.4.0
+isort==7.0.0
+mccabe==0.7.0
+platformdirs==4.5.1
+pycodestyle==2.14.0
+pylint==4.0.4
+soupsieve==2.8
+tomli==2.3.0
+tomlkit==0.13.3
+typing_extensions==4.15.0
